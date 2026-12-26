@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.o
+*.map
+*.lst
+.DS_Store
+fuentes/build/
